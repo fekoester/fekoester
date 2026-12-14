@@ -1,8 +1,8 @@
-### Hi, I'm Felix 👋
+### Hi, I'm Felix Köster (Koester) 👋
 
 **Theoretical physicist working on machine learning.** I treat learning machines as physical systems: how much can a fixed, untrained dynamical system compute (reservoir computing, up to reservoir language models), what governs how LLMs learn (training dynamics, optimizers, data), and how agents plan inside learned world models.
 
-📍 Tokyo · 🌐 [fekoester.github.io](https://fekoester.github.io) · 📝 [a long-form write-up with the math for every project](https://fekoester.github.io/projects/)
+📍 Tokyo · 🌐 [fekoester.github.io](https://fekoester.github.io) · 📝 [a long-form write-up with the math for every project](https://fekoester.github.io/projects/) · 🆔 [ORCID 0000-0002-3577-3690](https://orcid.org/0000-0002-3577-3690)
 
 ---
 
